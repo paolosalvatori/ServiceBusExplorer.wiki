@@ -1,0 +1,3 @@
+Double click a row or click **Repair and Resubmit Message** from the context menu to open a message in a separate dialog. This functionality allows to clone and send the selected messages to the same or an alternative  queue or topic in the **Service Bus** namespace. If you want to edit the payload, system properties or user-defined properties, you have to select, edit and send messages one at a time. 
+
+![Repair and resubmit message](https://i1.code.msdn.s-msft.com/windowsapps/service-bus-explorer-f2abca5a/image/file/143448/1/listener03.png)
