@@ -5,5 +5,6 @@
 1. [[Architecture]]
 
 ## Messages
-1. [[Repair and Resubmit Message]]
-2. [[Filter Expression]]
+1. [[Message content and properties view]]
+2. [[Repair and Resubmit Message]]
+3. [[Filter Expression]]
