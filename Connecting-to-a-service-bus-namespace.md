@@ -1,0 +1,6 @@
+1. You can connect by entering all the required fields manually
+2. You can connect by entering the full connection string
+3. You can connect with the connection strings stored in the config file
+
+![Connection Strings](https://camo.githubusercontent.com/b957042fe0156b5f3bd8765d4f5c5d5ed98efe59/68747470733a2f2f69312e636f64652e6d73646e2e732d6d7366742e636f6d2f77696e646f7773617070732f736572766963652d6275732d6578706c6f7265722d66326162636135612f696d6167652f66696c652f3134333434322f312f6d6963726f736f66742e736572766963656275732e636f6e6e656374696f6e737472696e672e706e67)
+
